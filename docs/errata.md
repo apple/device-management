@@ -2,6 +2,12 @@
 
 This document lists errata for the YAML schema. This is used when older versions of the schema are incorrect, and a fix was made in later schema to correct the problem.
 
+## Release 27.3
+
+### dep/skipkeys.yaml
+
+The `UnlockWithWatch` skip key never shipped and has been removed from the documentation.
+
 ## Release 27.2
 
 ### declarative/declarations/configurations/network.dns-proxy.yaml
